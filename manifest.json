@@ -1,0 +1,26 @@
+{
+  "name": "PRESTAMISTA RD",
+  "short_name": "PRESTAMISTA RD",
+  "description": "Sistema de control de préstamos, cobros, contratos y recibos térmicos 58mm para República Dominicana",
+  "id": "prestamista-rd",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0B2545",
+  "theme_color": "#0B2545",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='36' fill='%230B2545'/%3E%3Crect x='18' y='18' width='156' height='156' rx='26' fill='%23D90429' stroke='%23FFFFFF' stroke-width='6'/%3E%3Ctext x='96' y='118' text-anchor='middle' fill='%23FFFFFF' font-family='Arial,sans-serif' font-weight='900' font-size='74'%3ERD%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%230B2545'/%3E%3Crect x='48' y='48' width='416' height='416' rx='70' fill='%23D90429' stroke='%23FFFFFF' stroke-width='16'/%3E%3Ctext x='256' y='314' text-anchor='middle' fill='%23FFFFFF' font-family='Arial,sans-serif' font-weight='900' font-size='196'%3ERD%3C/text%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
